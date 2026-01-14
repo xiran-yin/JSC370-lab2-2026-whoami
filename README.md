@@ -64,7 +64,7 @@ Yibing Xia:
 
 Richard Xu:
 
-Xiran Yin:
+Xiran Yin: Hi I'm Xiran.
 
 Yujie Zeng:
 
